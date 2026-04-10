@@ -1,0 +1,57 @@
+{
+  "title": "EduHarness 하네스 엔지니어링 고도화",
+  "created": "2026-04-04",
+  "completed": "2026-04-04",
+  "description": "YouTube 영상 및 2026년 하네스 엔지니어링 베스트 프랙티스를 분석하여 현재 프로젝트에 반영되지 않은 핵심 개선 사항들을 구현",
+  "architectVerdict": "APPROVED",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "verify.sh — TypeScript any/함수길이/try-catch/불변성 자동 탐지 추가",
+      "priority": 1,
+      "passes": true
+    },
+    {
+      "id": "US-002",
+      "title": "system-check.sh — 필수 하네스 파일 검사 항목 강화",
+      "priority": 2,
+      "passes": true
+    },
+    {
+      "id": "US-003",
+      "title": "harness-checkpoint.sh — Level 2 자기 복구 (롤백 체크포인트)",
+      "priority": 3,
+      "passes": true
+    },
+    {
+      "id": "US-004",
+      "title": "harness-evolve.sh — AGENTS.md 변경도 추적하도록 확장",
+      "priority": 4,
+      "passes": true
+    },
+    {
+      "id": "US-005",
+      "title": "settings.json — 훅 보강 (PreCommit + 더 나은 상태 표시)",
+      "priority": 5,
+      "passes": true
+    },
+    {
+      "id": "US-006",
+      "title": "CLAUDE.md — Level 2 자기 복구 + 체크포인트 규칙 추가",
+      "priority": 6,
+      "passes": true
+    },
+    {
+      "id": "US-007",
+      "title": "measure.sh — 델타 트렌드 분석 및 3연속 정체 자동 탐지",
+      "priority": 7,
+      "passes": true
+    },
+    {
+      "id": "US-008",
+      "title": "harness (범용) skill 추가 — 비교육 앱용 기본 하네스 진입점",
+      "priority": 8,
+      "passes": true
+    }
+  ]
+}
